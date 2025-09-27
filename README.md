@@ -1,73 +1,74 @@
-# Welcome to your Lovable project
+# KODR – Know. Observe. Develop. Run
 
-## Project info
+**AI-powered Coding & Technical Learning Platform**
 
-**URL**: https://lovable.dev/projects/12edf4d0-7734-4af4-b744-817119805f2d
+---
 
-## How can I edit this code?
+## Live Demo
 
-There are several ways of editing your application.
+Explore the working platform here: [KODR Web App](https://kodr-ai-madhavansinghs-projects.vercel.app/)
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/12edf4d0-7734-4af4-b744-817119805f2d) and start prompting.
+## Problem Statement
 
-Changes made via Lovable will be committed automatically to this repo.
+Students and learners often face difficulty:
 
-**Use your preferred IDE**
+- Understanding complex or AI-generated code  
+- Grasping coding concepts line by line  
+- Preparing effectively for coding interviews or hackathons  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Traditional coding education methods are often too fast, generalized, or lack interactivity, making it hard for students to fully comprehend code logic, debug efficiently, or gain hands-on practice.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## Solution
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+**KODR** addresses these challenges with a modern, interactive platform:
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+- **Line-by-Line Code Explanation**: Users paste or write code, and the AI explains every line in real-time.  
+- **Flowchart Visualization**: Code logic is displayed as flowcharts for clear understanding.  
+- **Multi-Language Support**: JavaScript, Python, Java, C++, and more.  
+- **Adaptive Learning**: Feedback and hints adjust to the user’s level (beginner → advanced).  
+- **Interactive Quizzes & Practice**: Generate practice questions, track progress, and improve coding skills.  
+- **Hackathon & Interview Preparation**: Focused exercises to prepare users for real-world coding challenges.
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+## Project Vision
 
-**Edit a file directly in GitHub**
+KODR is a **next-gen coding learning platform** that bridges the gap between theory and practical coding skills. It empowers learners to:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- Understand code deeply  
+- Build skills that stand out  
+- Develop confidence in multiple programming languages  
+- Prepare efficiently for hackathons, interviews, and technical assessments
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Key Features
 
-## What technologies are used for this project?
+- AI-powered code explanations line by line  
+- Flowchart and pseudo-code visualizations  
+- Multi-language support: JS, Python, Java, C++, and more  
+- Adaptive feedback and hints  
+- Progress tracking and personalized learning  
+- Interactive quizzes and coding challenges
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Target Users
 
-## How can I deploy this project?
+- Students learning programming  
+- Job seekers preparing for coding interviews  
+- Hackathon participants seeking fast skill acquisition  
+- Developers wanting to understand code efficiently
 
-Simply open [Lovable](https://lovable.dev/projects/12edf4d0-7734-4af4-b744-817119805f2d) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
+## Technology (Optional Overview)
 
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Modern web platform with interactive, coder-friendly UI  
+- Real-time AI integration for code explanation  
+- Secure user profiles, progress tracking, and adaptive learning  
+- Responsive and smooth interface for desktop and tablet
